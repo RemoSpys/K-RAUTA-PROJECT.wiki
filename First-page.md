@@ -45,7 +45,7 @@ The owner monitors customer feedback and provides support for issues such as pro
 
 ### 1. **KAMPAANIAD (Campaigns)**
    - Promotional campaigns, special offers, and discounts available on the website.
-   - [More details](KAMPAANIAD (Campaigns))
+   - [More details](KAMPAANIAD)
 
 ### 2. **SMART NET**
    - Information about the loyalty program and exclusive member offers.
