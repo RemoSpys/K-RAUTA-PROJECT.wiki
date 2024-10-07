@@ -38,3 +38,129 @@ The owner uses analytics tools to monitor customer activity on the website, iden
 The owner monitors customer feedback and provides support for issues such as product returns or delivery problems. They ensure that all support queries are addressed promptly to maintain a high level of customer satisfaction.
 
 ---
+
+# K-Rauta Categories markdown
+
+## Main Sections
+
+### 1. **KAMPAANIAD (Campaigns)**
+   - Promotional campaigns, special offers, and discounts available on the website.
+   - [More details](Campaigns.md)
+
+### 2. **SMART NET**
+   - Information about the loyalty program and exclusive member offers.
+   - [More details](Smart-Net.md)
+
+### 3. **Koduomanik (Homeowner)**
+   - Products and services specifically tailored for homeowners.
+   - [More details](Homeowner.md)
+
+### 4. **Teenused (Services)**
+   - Various services offered by K-Rauta, such as installation and maintenance.
+   - [More details](Services.md)
+
+### 5. **Mööbel (Furniture)**
+   - A wide selection of furniture for home and office spaces.
+   - [More details](Furniture.md)
+
+### 6. **Kataloogid (Catalogs)**
+   - Digital catalogs showcasing products and collections from various categories.
+   - [More details](Catalogs.md)
+
+### 7. **Ideest lahenduseni (From Idea to Solution)**
+   - Inspirational content and solutions for home improvement and renovation projects.
+   - [More details](Ideas-to-Solution.md)
+
+### 8. **Meie kaubamärgid (Our Brands)**
+   - A showcase of the brands available at K-Rauta, with their exclusive products.
+   - [More details](Our-Brands.md)
+
+---
+
+## Product Categories (Tooted Valiku Alla)
+
+### 1. **Aed (Garden)**
+   - Gardening tools, outdoor furniture, plants, and landscaping products.
+   - [More details](Garden.md)
+
+### 2. **Kodumasinad (Home Appliances)**
+   - Home appliances such as refrigerators, washing machines, and kitchen electronics.
+   - [More details](Home-Appliances.md)
+
+### 3. **Telefonid, nutikellad, Apple pood (Phones, Smartwatches, Apple Store)**
+   - Latest smartphones, smartwatches, and Apple products.
+   - [More details](Phones-and-Smartwatches.md)
+
+### 4. **TV, audio, video, mängukonsoolid (TV, Audio, Video, Game Consoles)**
+   - Entertainment electronics like TVs, audio systems, and gaming consoles.
+   - [More details](TV-Audio-Video-Game-Consoles.md)
+
+### 5. **Arvutid ja tarvikud (Computers and Accessories)**
+   - Laptops, desktops, and various computer accessories.
+   - [More details](Computers-and-Accessories.md)
+
+### 6. **Mänguri arvutid ja tarvikud (Gaming Computers and Accessories)**
+   - Gaming setups, including high-performance PCs and gaming gear.
+   - [More details](Gaming-Computers-and-Accessories.md)
+
+### 7. **Santehnika ja küttesüsteemid (Plumbing and Heating Systems)**
+   - Plumbing fixtures and home heating systems.
+   - [More details](Plumbing-and-Heating.md)
+
+### 8. **Sisustus, mööbel, tekstiil (Interior, Furniture, Textiles)**
+   - Furniture and textiles for home decor.
+   - [More details](Interior-Furniture-Textiles.md)
+
+### 9. **Tööriistad (Tools)**
+   - A broad selection of tools for DIY and professional use.
+   - [More details](Tools.md)
+
+### 10. **Viimistlusmaterjalid (Finishing Materials)**
+   - Finishing materials like paint, wallpaper, and flooring.
+   - [More details](Finishing-Materials.md)
+
+### 11. **Ehitus ja remont (Construction and Renovation)**
+   - Building materials and renovation supplies.
+   - [More details](Construction-and-Renovation.md)
+
+### 12. **Sport, vaba aeg, turism ja riietus (Sport, Leisure, Tourism, Clothing)**
+   - Sports equipment, travel accessories, and clothing.
+   - [More details](Sport-Leisure-Tourism-Clothing.md)
+
+### 13. **Kodukaubad (Home Goods)**
+   - General home goods, kitchenware, and cleaning supplies.
+   - [More details](Home-Goods.md)
+
+### 14. **Mänguasjad, lastekaupad (Toys and Children’s Goods)**
+   - Toys and products for children.
+   - [More details](Toys-and-Children.md)
+
+### 15. **Lemmikloomatarbed (Pet Supplies)**
+   - Pet food, accessories, and care products.
+   - [More details](Pet-Supplies.md)
+
+### 16. **Lõhnaõlid, kosmeetika, hügieenitarbed (Perfumes, Cosmetics, Hygiene Products)**
+   - Beauty and hygiene products.
+   - [More details](Perfumes-Cosmetics-Hygiene.md)
+
+### 17. **Auto- ja motokaubad (Auto and Moto Goods)**
+   - Automotive and motorcycle accessories.
+   - [More details](Auto-and-Moto.md)
+
+### 18. **Valgustid (Lighting)**
+   - Indoor and outdoor lighting solutions.
+   - [More details](Lighting.md)
+
+### 19. **Riided, jalanõud ja aksessuaarid (Clothing, Footwear, Accessories)**
+   - Clothing, footwear, and accessories for various occasions.
+   - [More details](Clothing-Footwear-Accessories.md)
+
+### 20. **Outlet**
+   - Discounted products from various categories.
+   - [More details](Outlet.md)
+
+### 21. **Kingitused, peokaubad (Gifts and Party Supplies)**
+   - Gift ideas and party decorations.
+   - [More details](Gifts-and-Party-Supplies.md)
+
+---
