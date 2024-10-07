@@ -71,4 +71,4 @@
 21. **Kingitused, peokaubad (Gifts and Party Supplies)**  
    Gift ideas, party decorations, and event supplies.
 
-[Go Back to the First Page](LandingPage)  
+[Go Back to the Landing Page](LandingPage)  
