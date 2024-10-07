@@ -49,7 +49,7 @@ The owner monitors customer feedback and provides support for issues such as pro
 
 ### 2. **SMART NET**
    - Information about the loyalty program and exclusive member offers.
-   - [More details](Smart-Net)
+   - [More details](SmartNet)
 
 ### 3. **Koduomanik (Homeowner)**
    - Products and services specifically tailored for homeowners.
